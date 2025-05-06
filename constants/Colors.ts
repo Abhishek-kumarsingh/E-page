@@ -1,0 +1,47 @@
+const tintColorLight = '#3553A4';
+const tintColorDark = '#6C8FFF';
+
+export default {
+  light: {
+    text: '#1A1A1A',
+    background: '#FFFFFF',
+    cardBackground: '#F8F8F8',
+    tint: tintColorLight,
+    tabIconDefault: '#CCCCCC',
+    tabIconSelected: tintColorLight,
+    border: '#E5E5E5',
+    notification: '#FF3B30',
+    primaryButton: '#3553A4',
+    secondaryButton: '#E5E5E5',
+    progress: '#4CAF50',
+    pageBackground: '#FFFFFF',
+  },
+  dark: {
+    text: '#F2F2F2',
+    background: '#121212',
+    cardBackground: '#1E1E1E',
+    tint: tintColorDark,
+    tabIconDefault: '#666666',
+    tabIconSelected: tintColorDark,
+    border: '#333333',
+    notification: '#FF453A',
+    primaryButton: '#6C8FFF',
+    secondaryButton: '#333333',
+    progress: '#69B46C',
+    pageBackground: '#1A1A1A',
+  },
+  sepia: {
+    text: '#5F4B32',
+    background: '#F5EFDC',
+    cardBackground: '#FFF8E7',
+    tint: '#8E7959',
+    tabIconDefault: '#BFBBAA',
+    tabIconSelected: '#8E7959',
+    border: '#E0D8C1',
+    notification: '#D67446',
+    primaryButton: '#8E7959',
+    secondaryButton: '#E0D8C1',
+    progress: '#97A678',
+    pageBackground: '#FFF8E7',
+  },
+};

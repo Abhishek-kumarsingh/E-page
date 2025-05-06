@@ -1,0 +1,3 @@
+@echo off
+echo Starting Expo using the recommended approach...
+npx expo start
